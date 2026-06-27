@@ -1,0 +1,39 @@
+# Environment — JANGAN PERNAH commit file ini
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Model cache (besar, tidak perlu di-commit)
+.cache/
+models/
+*.bin
+*.pt
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data sensitif
+data/data_transaksi_real.csv
